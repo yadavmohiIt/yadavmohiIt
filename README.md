@@ -1,5 +1,7 @@
-## Hi there 👋
+## About me 
+I am a data-driven professional with experience working as a Political Analyst. I specialize in turning complex datasets into clear, actionable insights that drive business decisions. With expertise in data visualization, statistical analysis and problem-solving. I strive to bring value to organizations by optimizing data process and uncovering trends that impact growth.
 
+Advance proficiency in Excel, SQL, Python, Data Visualization tools like Power BI, Tableau, Skilled in statistical analysis.
 <!--
 **yadavmohiIt/yadavmohiIt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
