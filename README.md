@@ -1,11 +1,11 @@
 
 👨‍💻 About Me
 • 	🔍 Data Analyst passionate about turning raw data into actionable insights.
-• 	📊 Skilled in SQL, Python, and BI tools (Tableau, Power BI) for data wrangling, visualization, and reporting.
-• 	🛠️ Experienced in Advance sql queries, data warehousing, and workflow automation to streamline analytics pipelines.
+• 	📊 Skilled in SQL, Python, and BI tools (Tableau, Power BI) for data wrangling,                 visualization, and reporting.
+• 	🛠️ Experienced in Advance sql queries, data warehousing, and workflow automation to              streamline analytics pipelines.
 • 	📈 Strong background in business intelligence, market research, and storytelling with data.
 • 	🎯 Currently transitioning into a Data Scientist.
-• 	🌱 Always learning from machine learning models to geopolitical and philosophical frameworks and applying them to real-world problems.
+• 	🌱 Always learning from machine learning models to geopolitical and philosophical                frameworks and applying them to real-world problems.
 • 	🤝 Open to collaboration on analytics projects, dashboards, and educational content.
 
 💡 Fun Facts
